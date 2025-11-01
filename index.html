@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Contact form</title>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Contact Us</h2>
+      <div class="input1">
+        <div>
+          <label for="firstname">First Name*</label><br />
+          <input type="text" id="firstname" />
+          <small class="error"></small>
+        </div>
+
+        <div>
+          <label for="lastname">Last Name*</label><br />
+          <input type="text" id="lastname" />
+          <small class="error"></small>
+        </div>
+      </div>
+      <div class="email">
+        <label for="email">Email Adress*</label>
+        <input type="email" name="email" id="email" />
+        <small class="error"></small>
+      </div>
+      <div class="query">
+        <label for="query">Query Type*</label>
+        <div class="input2">
+          <div>
+            <input type="radio" name="radio" id="general" />
+            <label for="general"> General Enquiry</label>
+          </div>
+          <div>
+            <input type="radio" name="radio" id="support" />
+            <label for="support"> Support Request</label>
+          </div>
+        </div>
+        <small class="error"></small>
+      </div>
+      <div class="message">
+        <label for="message"> Message*</label>
+        <textarea name="message" id="msg"></textarea>
+        <small class="error"></small>
+      </div>
+      <div class="checkbox">
+        <input type="checkbox" name="checkbox" id="chkbox" />
+        <small>I consent to being contacted by the Team</small>
+      </div>
+      <small class="error check-error"></small>
+      <button type="submit" id="btn">Submit</button>
+    </div>
+    <div class="popup" id="popup">
+      <h4>
+        <img src="assets/images/icon-success-check.svg" alt="" />Message Sent!
+      </h4>
+      <p>Thanks for completing the form we will be in touch soon</p>
+    </div>
+    <div class="overlay"></div>
+  </body>
+  <script src="script.js"></script>
+</html>
